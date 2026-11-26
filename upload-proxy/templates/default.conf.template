@@ -39,8 +39,8 @@ server {
     # presigns PutObject and UploadPart (PUT) for keys that
     # ResourceUploadTypeRegistry.buildKey builds under these four prefixes of
     # the `movies` bucket (MINIO_BUCKET):
-    #   videos/<movieId>/...         movie bundle (HLS, original)
-    #   subtitles/<movieId>/...      subtitle sources
+    #   videos/<movieId>/...         movie bundle and uploaded subtitle sources
+    #   subtitles/<movieId>/...      legacy in-flight uploads
     #   temp/video-replace/...       video replace staging
     #   documents/books/<bookId>/... chapter PDFs
     # Multipart create/complete/abort, HEAD/GET/LIST and every admin call go

@@ -50,7 +50,8 @@ a staging object:
 arn:aws:s3:::movies/images/*          posters, covers, avatars (public, unsigned)
 arn:aws:s3:::movies/videos/*/hls/*    playlists, segments, subtitle renditions
 arn:aws:s3:::movies/audio/*/hls/*     reserved; ships now so audio needs no policy change
-arn:aws:s3:::movies/subtitles/*       uploaded subtitle sources (signed links)
+arn:aws:s3:::movies/videos/*/subtitles/*   uploaded subtitle sources (signed links)
+arn:aws:s3:::movies/subtitles/*            legacy subtitle sources (signed links)
 arn:aws:s3:::movies/books/*           generated reader pages (signed links)
 ```
 
